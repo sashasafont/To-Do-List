@@ -1,0 +1,24 @@
+{
+  "name": "todo-list-app",
+  "version": "1.0.0",
+  "description": "A simple To-Do List application built with HTML, CSS, and JavaScript.",
+  "main": "src/scripts/app.js",
+  "scripts": {
+    "start": "live-server src",
+    "dev": "live-server src"
+  },
+  "keywords": [
+    "todo",
+    "list",
+    "application",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "author": "Sasha Safont",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
